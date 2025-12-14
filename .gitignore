@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.env
+venv/
+.env/
+.DS_Store
+.idea/
+.vscode/
+Final project.pdf
+final project draft1.docx
+final report draft 2.docx
